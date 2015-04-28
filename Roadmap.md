@@ -36,6 +36,7 @@
 
  ## Version 0.3 (**TAG this version**) ##
 
+  * Rebuild the game engine ? (Integrating LunatiX Engine 0.3)
   * integrate the mega missile ?
   * improve the enemies coming (create a queue)
   * create the first boss
