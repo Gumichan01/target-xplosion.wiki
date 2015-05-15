@@ -36,7 +36,7 @@
   
  ## Version 0.3 (TAG) ##
 
-  * Rebuild the game engine (Integrating LunatiX Engine 0.4)
+  * Rebuild the game engine (Integrating LunatiX Engine 0.5)
   * Create a queue
   * Improve the pattern of ennemies
   * Create the first boss
