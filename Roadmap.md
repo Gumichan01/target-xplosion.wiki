@@ -30,13 +30,13 @@
   * ~~HUD (health point, bombs available, rockets)~~
   * ~~Integrate a full SDL 2 support~~
   * ~~Create a Linux version of the game~~
-  * Integrate new items and their effects (~~Health~~, ~~Shield~~, ~~Rocket bonus~~, ~~Bomb bonus~~, Laser bonus)
+  * Integrate new items and their effects (~~Health~~, ~~Shield~~, Rocket bonus, Bomb bonus, Laser bonus)
 
 
   
  ## Version 0.3 (TAG) ##
 
-  * Rebuild the game engine (Integrating LunatiX Engine 0.5)
+  * ~~Rebuild the game engine (Integrating LunatiX Engine 0.5)~~
   * Create a queue
   * Improve the pattern of ennemies
   * Create the first boss
