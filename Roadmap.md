@@ -35,9 +35,11 @@
 ## Version 0.3 (TAG) ##
 
   * ~~Rebuild the game engine using LunatiX Engine 0.5~~
-  * Improve the assets management (XML)
-  * Refactore the speed structure
+  * Refactor the speed structure to LX_Vector2D
+  * Integrate the shield visual effect on the player
+  * Integrate the particle into the rocket instance
   * Create a queue
+  * Improve the assets management
   * Improve the pattern of ennemies
   * Create the first boss
   * Create a level file (1 file = 1 level)
