@@ -13,23 +13,22 @@
 
 ## Gameplay (Work in progress) ##
 
- The game consists of various levels. On each level you begin with a rank.
- A rank is like a difficulty level. 3 ranks are available :
+The game consists of various levels. On each level you begin with a rank.  
+A rank is like a difficulty level. 3 ranks are available :
+ * Rank A : the hardest rank
+ * Rank B : the normal rank
+ * Rank C : the easiest rank
 
-  * Rank A : the hardest rank
-  * Rank B : the normal rank
-  * Rank C : the easiest rank
+According to your score in a level, you can start the next level with a higher or a lower rank, or even at the same rank.
 
- According to your score in a level, you can start the next level with a higher or a lower rank, or even at the same rank.
-
- You have different weapons you will use in this game (missiles, laser,...).
+You have different weapons you will use in this game (missiles, laser,...).
 
 
 
 ## Technical features (Work in progress) ##
 
 
- The game will have these following features (non exhaustive) :
+The game will have these following features (non exhaustive) :
 
   * a scoring system
   * a zelda-like profile system
@@ -40,18 +39,17 @@
   * etc.
 
 
-
 ## Languages and library ##
 
 
- The game was developed in C++, uses the SDL library thanks to [LunatiX Engine](https://code.google.com/p/lunatix-engine/) and the Lua scripts.
+The game was developed in C++, uses the SDL library thanks to [LunatiX Engine](https://code.google.com/p/lunatix-engine/) and the Lua scripts.
 
 
 
 ## Licence ##
 
 
- Target Xplosion is available under the GNU GPL v3. But some contents as images, font or music may be under Creative Commons.
- LunatiX Engine is under the zlib/libpng license.
+Target Xplosion is available under the GNU GPL v3. But some contents as images, font or music may be under Creative Commons.  
+LunatiX Engine is under the zlib/libpng license.
 
 
