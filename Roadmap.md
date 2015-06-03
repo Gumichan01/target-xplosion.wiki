@@ -2,25 +2,23 @@
 
   * Let's go (^_^)
 
- ## ~~Version 0.1~~ ##
+## ~~Version 0.1~~ ##
 
   * ~~Physic engine~~
   * ~~Sound engine~~
   * ~~Graphic engine~~
   * ~~Rendering text engine~~
-
   * ~~Player + enemies + missiles~~
   * ~~User's event~~
   * ~~Collision~~
   * ~~Moving + entities' death~~
   * ~~Clean dead missiles + enemies + player~~
   * ~~Display all sprites~~
-
   * ~~Create a configuration file (width, height, fullscreen choice, ...)~~
 
 
 
- ## Version 0.2 ##
+## Version 0.2 ##
 
   * ~~Integrate other missiles types (classic shoot, rocket, laser, bomb)~~
   * ~~Integrate the critical rate into the player damages calculation~~
@@ -34,10 +32,14 @@
 
 
   
- ## Version 0.3 (TAG) ##
+## Version 0.3 (TAG) ##
 
-  * ~~Rebuild the game engine (Integrating LunatiX Engine 0.5)~~
+  * ~~Rebuild the game engine using LunatiX Engine 0.5~~
+  * Refactor the speed structure to LX_Vector2D
+  * Integrate the shield visual effect on the player
+  * Integrate the particle into the rocket instance
   * Create a queue
+  * Improve the assets management
   * Improve the pattern of ennemies
   * Create the first boss
   * Create a level file (1 file = 1 level)
@@ -45,7 +47,7 @@
 
 
 
- ## To version 1.0 ##
+## To version 1.0 ##
 
   * Include other enemy types (add new pattern for each new enemy kind)
   * Build various levels (up to 10 world with 3 levels per world >> 30 levels); status : 0/30 level(s)
@@ -59,7 +61,7 @@
 
 
 
- ## Important features ##
+## Important features ##
 
  * Rank system (difficulty)
  * Integrate different kinds of weapon
@@ -69,8 +71,7 @@
 
 
 
- ## Other possibles features ##
-
+## Other possibles features ##
 
   * Story mode
   * Practice mode
