@@ -28,7 +28,7 @@
   * ~~HUD (health point, bombs available, rockets)~~
   * ~~Integrate a full SDL 2 support~~
   * ~~Create a Linux version of the game~~
-  * Integrate new items and their effects (~~Health~~, ~~Shield~~, Rocket bonus, ~~Bomb bonus~~, Laser bonus)
+  * Integrate new items and their effects (~~Health~~, ~~Shield~~, ~~Rocket bonus~~, ~~Bomb bonus~~, Laser bonus)
 
 
   
