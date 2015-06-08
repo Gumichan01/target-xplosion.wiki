@@ -28,7 +28,7 @@
   * ~~HUD (health point, bombs available, rockets)~~
   * ~~Integrate a full SDL 2 support~~
   * ~~Create a Linux version of the game~~
-  * Integrate new items and their effects (~~Health~~, ~~Shield~~, ~~Rocket bonus~~, ~~Bomb bonus~~, Laser bonus)
+  * ~~Integrate new items and their effects (Health, Shield, Rocket bonus, Bomb bonus, Laser bonus)~~
 
 
   
@@ -37,20 +37,21 @@
   * ~~Rebuild the game engine using LunatiX Engine 0.5~~
   * ~~Refactor the speed structure to LX_Vector2D~~
   * ~~Integrate the shield visual effect on the player~~
-  * Integrate the particle into the rocket instance
-  * Create a queue
+  * ~~Integrate the particle into the rocket instance~~
   * Improve the assets management
+  * Create a level file (1 file = 1 level)
+  * Create a queue
   * Improve the pattern of ennemies
   * Create the first boss
-  * Create a level file (1 file = 1 level)
   * Improve the gameplay keeping the keyboard ~~or using the mouse~~(problem with the implementation, TODO later if possible )
 
 
 
 ## To version 1.0 ##
 
+  * Joystick integration
   * Include other enemy types (add new pattern for each new enemy kind)
-  * Build various levels (up to 10 world with 3 levels per world >> 30 levels); status : 0/30 level(s)
+  * Build various levels (20 levels) ; status : 0/20 level(s)
   * Create a title screen + the main menu (play, practice, credits)
   * Create a complete profile system (create, delete, update, read)
   * Modify the main menu (create a zelda-like menu) to integrate the profil system
