@@ -41,8 +41,8 @@
   * Improve the assets management
   * ~~Create a level file (1 file = 1 level)~~
   * ~~Create a queue~~
-  * Improve the pattern of ennemies
-  * Create the first boss
+  * ~~Improve the pattern of ennemies~~
+  * ~~Create the first boss~~
   * Improve the gameplay keeping the keyboard ~~or using the mouse~~(problem with the implementation, TODO later if possible )
 
 
@@ -57,7 +57,7 @@
   * Modify the main menu (create a zelda-like menu) to integrate the profil system
   * Build an auto-save system (save the player's features [max\_health, attack, shield, critical rate, bombs], the next level id, and the number of total deaths)
   * Credits
-  * Localization (easy languages use)
+  * Localization
   * Co-operation
 
 
