@@ -39,8 +39,8 @@
   * ~~Integrate the shield visual effect on the player~~
   * ~~Integrate the particle into the rocket instance~~
   * Improve the assets management
-  * Create a level file (1 file = 1 level)
-  * Create a queue
+  * ~~Create a level file (1 file = 1 level)~~
+  * ~~Create a queue~~
   * Improve the pattern of ennemies
   * Create the first boss
   * Improve the gameplay keeping the keyboard ~~or using the mouse~~(problem with the implementation, TODO later if possible )
