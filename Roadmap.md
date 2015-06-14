@@ -43,13 +43,13 @@
   * ~~Create a queue~~
   * ~~Improve the pattern of ennemies~~
   * ~~Create the first boss~~
-  * Improve the gameplay keeping the keyboard ~~or using the mouse~~(problem with the implementation, TODO later if possible )
+  * Improve the gameplay of the keyboard
 
 
 
 ## To version 1.0 ##
 
-  * Joystick integration
+  * Joystick integration (Work in progress)
   * Include other enemy types (add new pattern for each new enemy kind)
   * Build various levels (20 levels) ; status : 0/20 level(s)
   * Create a title screen + the main menu (play, practice, credits)
