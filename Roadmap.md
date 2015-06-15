@@ -38,12 +38,12 @@
   * ~~Refactor the speed structure to LX_Vector2D~~
   * ~~Integrate the shield visual effect on the player~~
   * ~~Integrate the particle into the rocket instance~~
-  * Improve the assets management
+  * ~~Improve the assets management~~
   * ~~Create a level file (1 file = 1 level)~~
   * ~~Create a queue~~
   * ~~Improve the pattern of ennemies~~
   * ~~Create the first boss~~
-  * Improve the gameplay of the keyboard
+  * ~~Improve the gameplay of the keyboard~~
 
 
 
@@ -51,7 +51,7 @@
 
   * Joystick integration (Work in progress)
   * Include other enemy types (add new pattern for each new enemy kind)
-  * Build various levels (20 levels) ; status : 0/20 level(s)
+  * Build various levels (21 levels) ; status : 1/21 level(s)
   * Create a title screen + the main menu (play, practice, credits)
   * Create a complete profile system (create, delete, update, read)
   * Modify the main menu (create a zelda-like menu) to integrate the profil system
@@ -65,7 +65,7 @@
 ## Important features ##
 
  * Rank system (difficulty)
- * Integrate different kinds of weapon
+ * Integrate different kinds of weapon (DONE)
  * Allow moding (images, music, sounds)
  * Tutorial
  * New game+
@@ -75,7 +75,7 @@
 ## Other possibles features ##
 
   * Story mode
-  * Practice mode
+  * Scoring and survival mode
   * In solo mode, choose the device to play (keyboard or gamepad)
   * Multiplayer mode (Version 1.1 or before)
 
