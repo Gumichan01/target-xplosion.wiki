@@ -27,7 +27,6 @@ You have different weapons you will use in this game (missiles, laser,...).
 
 ## Technical features (Work in progress) ##
 
-
 The game will have these following features (non exhaustive) :
 
   * a scoring system
@@ -41,10 +40,16 @@ The game will have these following features (non exhaustive) :
 
 ## Languages and library ##
 
-
 The game was developed in C++, uses the SDL library thanks to [LunatiX Engine](https://code.google.com/p/lunatix-engine/) and the Lua scripts.
 
 
+## Download ##
+
+ A first demo of the game is available. The current version of the demo is 0.3.
+This version was tested on Windows and Linux (Ubuntu 12.04).
+  - [Windows version] (http://gumichan01.olympe.in/download/Gumichan01-Target_Xplosion_v0.3-win.zip) 
+  - Linux version: coming soon
+ 
 
 ## Licence ##
 
