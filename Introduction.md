@@ -54,7 +54,7 @@ This version was tested on Windows and Linux (Ubuntu 12.04).
 ## Licence ##
 
 
-Target Xplosion is available under the GNU GPL v3. But some contents as images, font or music may be under Creative Commons.  
+Target Xplosion is available under the GNU GPL v3. But additionnal contents (images, font, music) are under Creative Commons.  
 LunatiX Engine is under the zlib/libpng license.
 
 
