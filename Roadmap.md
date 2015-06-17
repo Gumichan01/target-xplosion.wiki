@@ -18,7 +18,7 @@
 
 
 
-## Version 0.2 ##
+## ~~Version 0.2~~ ##
 
   * ~~Integrate other missiles types (classic shoot, rocket, laser, bomb)~~
   * ~~Integrate the critical rate into the player damages calculation~~
@@ -32,7 +32,7 @@
 
 
   
-## Version 0.3 (TAG) ##
+## ~~Version 0.3~~ ##
 
   * ~~Rebuild the game engine using LunatiX Engine 0.5~~
   * ~~Refactor the speed structure to LX_Vector2D~~
@@ -46,6 +46,29 @@
   * ~~Improve the gameplay of the keyboard~~
 
 
+  
+## Version 0.4 ##
+
+  * Title screen
+  * Menu (play, options)
+  * Option (set joystick/keyboard command)
+  * Store the path to assets in a XML file
+  * TinyXML2 integration
+  * Results screen
+  * Build levels (5 levels at least) 
+  * Integrate the rank system
+  
+  
+
+## Version 0.5 (Draft) ##
+
+  * Improve the menu
+  * Profile system
+  * Auto-save system
+  * ore level of course (^_^)
+  
+  
+  
 
 ## To version 1.0 ##
 
