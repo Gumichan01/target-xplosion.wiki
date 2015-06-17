@@ -47,7 +47,7 @@ The game was developed in C++, uses the SDL library thanks to [LunatiX Engine](h
 
  A first demo of the game is available. The current version of the demo is 0.3.
 This version was tested on Windows and Linux (Ubuntu 12.04).
-  - [Windows version] (http://gumichan01.olympe.in/download/Gumichan01-Target_Xplosion_v0.3-win.zip) 
+  - [Windows version] (http://gumichan01.olympe.in/download/Gumichan01-Target_Xplosion_v0.3-win32.zip) 
   - Linux version: coming soon
  
 
