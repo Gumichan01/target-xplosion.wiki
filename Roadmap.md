@@ -52,9 +52,9 @@
   * Title screen
   * Menu (play, options)
   * Option (set joystick/keyboard command)
-  * Store the path to assets in a XML file
-  * TinyXML2 integration
-  * Results screen
+  * ~~Store the path to main assets in a XML file~~
+  * ~~TinyXML2 integration~~
+  * Result screen
   * Build levels (5 levels at least) 
   * Integrate the rank system
   
@@ -65,7 +65,7 @@
   * Improve the menu
   * Profile system
   * Auto-save system
-  * ore level of course (^_^)
+  * More level of course (^_^)
   
   
   
