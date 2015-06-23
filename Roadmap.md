@@ -53,6 +53,7 @@
   * Menu (play, options)
   * Option (set joystick/keyboard command)
   * ~~Store the path to main assets in a XML file~~
+  * Create a new item
   * ~~TinyXML2 integration~~
   * Result screen
   * Build levels (5 levels at least) 
