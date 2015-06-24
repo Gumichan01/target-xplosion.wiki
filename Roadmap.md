@@ -49,21 +49,30 @@
   
 ## Version 0.4 ##
 
+This version will have the game title, animations, XML configuration,  
+new levels, and a draft of the rank system.
+
   * Title screen
-  * Menu (play, options)
-  * Option (set joystick/keyboard command)
   * ~~Store the path to main assets in a XML file~~
   * ~~Create a new item~~
   * ~~TinyXML2 integration~~
+  * ~~Alarm sound and boss music~~
+  * Animation of entities explosion (player, enemies,boss)
   * Result screen
-  * Build levels (5 levels at least) 
+  * Build levels
   * Integrate the rank system
   
   
 
 ## Version 0.5 (Draft) ##
 
-  * Improve the menu
+This version will focus on the main menu, options, and the profile system.  
+This will be the most important part of the game.  
+It will also have new levels.
+
+  * Menu (play, options)
+  * Option (set joystick/keyboard command)
+  * Improve the joystick integration
   * Profile system
   * Auto-save system
   * More level of course (^_^)
@@ -89,8 +98,8 @@
 ## Important features ##
 
  * Rank system (difficulty)
- * Integrate different kinds of weapon (DONE)
- * Allow moding (images, music, sounds)
+ * ~~Integrate different kinds of weapon~~
+ * ~~Allow moding (images, music, sounds)~~
  * Tutorial
  * New game+
 
