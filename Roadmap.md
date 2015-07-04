@@ -52,6 +52,7 @@
 This version will have the game title, animations, XML configuration,  
 new levels, and a draft of the rank system.
 
+  * Integrate new modifications from LunatiX Engine 0.6
   * Title screen
   * ~~Store the path to main assets in a XML file~~
   * ~~Create a new item~~
