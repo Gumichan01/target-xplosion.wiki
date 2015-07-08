@@ -52,13 +52,13 @@
 This version will have the game title, animations, XML configuration,  
 new levels, and a draft of the rank system.
 
-  * Integrate new modifications from LunatiX Engine 0.6
+  * ~~Integrate new modifications from LunatiX Engine 0.6~~
   * Title screen
   * ~~Store the path to main assets in a XML file~~
   * ~~Create a new item~~
   * ~~TinyXML2 integration~~
   * ~~Alarm sound and boss music~~
-  * Animation of entities explosion (player, enemies,boss)
+  * Animation of entities explosion (player, enemies,~~boss~~)
   * Result screen
   * Build levels
   * Integrate the rank system
