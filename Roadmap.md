@@ -59,8 +59,8 @@ new levels, and a draft of the rank system.
   * ~~TinyXML2 integration~~
   * ~~Alarm sound and boss music~~
   * Animation of entities explosion (player, enemies,~~boss~~)
-  * Result screen
-  * Build levels
+  * ~~Result screen~~
+  * Build levels (level 1 Work In Progress: Boss done)
   * Integrate the rank system
   
   
