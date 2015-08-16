@@ -61,6 +61,7 @@ new levels, and a draft of the rank system.
   * Animation of entities explosion (player, enemies,~~boss~~)
   * ~~Result screen~~
   * Build levels (level 1 Work In Progress: Boss done)
+  * Implement the Mega bullet and the Giga bullet
   * Integrate the rank system
   
   
