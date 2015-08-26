@@ -61,7 +61,7 @@ new levels, and a draft of the rank system.
   * Animation of entities explosion (player, enemies,~~boss~~)
   * ~~Result screen~~
   * Build levels (level 1 Work In Progress: Boss done)
-  * Implement the Mega bullet and the Giga bullet
+  * ~~Implement the Mega bullet~~ 
   * Integrate the rank system
   
   
@@ -85,6 +85,7 @@ It will also have new levels.
 ## To version 1.0 ##
 
   * Joystick integration (Work in progress)
+  * Giga bullet and Tera bullet
   * Include other enemy types (add new pattern for each new enemy kind)
   * Build various levels (21 levels) ; status : 1/21 level(s)
   * Create a title screen + the main menu (play, practice, credits)
@@ -100,8 +101,8 @@ It will also have new levels.
 ## Important features ##
 
  * Rank system (difficulty)
- * ~~Integrate different kinds of weapon~~
- * ~~Allow moding (images, music, sounds)~~
+ * ~~Integrate different weapons~~
+ * ~~Allow moding on the player assets and the level music~
  * Tutorial
  * New game+
 
