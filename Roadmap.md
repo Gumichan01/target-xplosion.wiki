@@ -49,26 +49,33 @@
   
 ## Version 0.4 ##
 
-This version will have the game title, animations, XML configuration,  
-new levels, and a draft of the rank system.
+This version will have the game title, XML configuration,  
+a new level, and the rank system.
 
   * ~~Integrate new modifications from LunatiX Engine 0.6~~
   * Title screen
-  * ~~Store the path to main assets in a XML file~~
+  * ~~Store the path to the main assets in a XML file~~
   * ~~Create a new item~~
   * ~~TinyXML2 integration~~
   * ~~Alarm sound and boss music~~
   * Animation of entities explosion (player, enemies,~~boss~~)
   * ~~Result screen~~
+  * New enemies (WIP)
   * Build levels (level 1 Work In Progress: Boss done)
-  * ~~Implement the Mega bullet~~ 
-  * Integrate the rank system
-  
-  
+  * ~~Implement the Mega bullet~~
+  * ~~Integrate the rank system~~
+  * ~~Refactored the source code. This is nasty!~~
+
+
 
 ## Version 0.5 (Draft) ##
 
-This version will focus on the main menu, options, and the profile system.  
+This version will be a sort of reboot.  
+Actually, the game system will be rebuilt.
+The rank system will not changed, but the item system,  
+some death and shot patterns and the skills of the player will be changed.
+**This version will be a preview of the definitive version of Target Xplosion**  
+Moreover, it will be focused on the main menu, options, and the profile system.  
 This will be the most important part of the game.  
 It will also have new levels.
 
@@ -78,9 +85,8 @@ It will also have new levels.
   * Profile system
   * Auto-save system
   * More level of course (^_^)
-  
-  
-  
+
+
 
 ## To version 1.0 ##
 
@@ -90,11 +96,13 @@ It will also have new levels.
   * Build various levels (21 levels) ; status : 1/21 level(s)
   * Create a title screen + the main menu (play, practice, credits)
   * Create a complete profile system (create, delete, update, read)
-  * Modify the main menu (create a zelda-like menu) to integrate the profil system
-  * Build an auto-save system (save the player's features [max\_health, attack, shield, critical rate, bombs], the next level id, and the number of total deaths)
+  * Modify the main menu (create a zelda-like menu) to integrate  
+the profil system
+  * Build an auto-save system (save the player's features [max\_health,  
+attack, shield, critical rate, bombs], the next level id, and 
+the number of total deaths)
   * Credits
   * Localization
-  * Co-operation
 
 
 

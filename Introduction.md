@@ -7,7 +7,7 @@
 
  Target Xplosion is a shoot'em up video game.
 
- The main purpose of this project is to make a complete, modular, and customizable game, with different enemies and missiles.
+ The main purpose of this project is to make a modular and customizable game, with different enemies and missiles.
 
 
 
@@ -15,13 +15,16 @@
 
 The game consists of various levels. On each level you begin with a rank.  
 A rank is like a difficulty level. 3 ranks are available :
- * Rank A : the hardest rank
- * Rank B : the normal rank
- * Rank C : the easiest rank
+ * A : the hardest rank
+ * B : the normal rank
+ * C : the easiest rank
 
-According to your score in a level, you can start the next level with a higher or a lower rank, or even at the same rank.
+According to your score in a level, you can start the next level  
+with a higher or a lower rank, or even at the same rank.
 
-You have different weapons you will use in this game (missiles, laser,...).
+~~You have different weapons you will 
+use in this game (missiles, laser,...).~~ A new game system will be set soon...
+
 
 
 
@@ -32,15 +35,16 @@ The game will have these following features (non exhaustive) :
   * a scoring system
   * a zelda-like profile system
   * an auto-saving system
-  * story mode
+  * moding (sprite, sound, music)
   * practice mode
   * multiplayer mode (with joystick for the 2nd player)
   * etc.
 
 
+
 ## Languages and library ##
 
-The game was developed in C++, uses the SDL library thanks to [LunatiX Engine](https://code.google.com/p/lunatix-engine/) and the Lua scripts.
+The game is developed in C++, uses the SDL library thanks to [LunatiX Engine](https://code.google.com/p/lunatix-engine/) and the Lua scripts.
 
 
 ## Download ##
@@ -55,7 +59,7 @@ This version was tested on Windows and Linux (Ubuntu 12.04).
 ## Licence ##
 
 
-Target Xplosion is available under the GNU GPL v3. But additionnal contents (images, font, music) are under Creative Commons.  
+Target Xplosion is available under the GNU GPLv3. But additionnal contents (images, font, music) are under Creative Commons.  
 LunatiX Engine is under the zlib/libpng license.
 
 
