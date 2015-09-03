@@ -71,7 +71,7 @@ a new level, and the rank system.
 This version will be a sort of reboot.  
 Actually, the game system will be rebuilt.
 The rank system will not changed, but the item system,  
-some death and shot patterns and the skills of the player will be changed.
+some death and shot patterns and the skills of the player will be changed.  
 **This version will be a preview of the definitive version of Target Xplosion**  
 Moreover, it will be focused on the main menu, options, and the profile system.  
 This will be the most important part of the game.  
