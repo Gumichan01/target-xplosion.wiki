@@ -58,17 +58,15 @@ a new level, and the rank system.
   * ~~Create a new item~~
   * ~~TinyXML2 integration~~
   * ~~Alarm sound and boss music~~
-  * Animation of entities explosion (player, enemies,~~boss~~)
   * ~~Result screen~~
-  * New enemies (WIP)
-  * Build levels (level 1 Work In Progress: Boss done)
+  * Build level 1 (Work In Progress: Boss done)
   * ~~Implement the Mega bullet~~
   * ~~Integrate the rank system~~
   * ~~Refactored the source code. This is nasty!~~
 
 
 
-## Version 0.5 (Draft) ##
+## Version 0.5 ##
 
 This version will be a sort of reboot.  
 Actually, the game system will be rebuilt.
@@ -85,6 +83,9 @@ It will also have new levels.
   * Profile system
   * Auto-save system
   * More level of course (^_^)
+  * Rebuild the item management
+  * Rebuild the game system from scratch
+  * Animation of entities explosion (player, enemies,~~boss~~)
 
 
 
