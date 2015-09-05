@@ -49,17 +49,16 @@
   
 ## Version 0.4 ##
 
-This version will have the game title, XML configuration,  
+This version will have an XML configuration,  
 a new level, and the rank system.
 
   * ~~Integrate new modifications from LunatiX Engine 0.6~~
-  * Title screen
   * ~~Store the path to the main assets in a XML file~~
   * ~~Create a new item~~
   * ~~TinyXML2 integration~~
   * ~~Alarm sound and boss music~~
   * ~~Result screen~~
-  * Build level 1 (Work In Progress: Boss done)
+  * ~~Build level 1~~
   * ~~Implement the Mega bullet~~
   * ~~Integrate the rank system~~
   * ~~Refactored the source code. This is nasty!~~
@@ -70,13 +69,13 @@ a new level, and the rank system.
 
 This version will be a sort of reboot.  
 Actually, the game system will be rebuilt.
-The rank system will not changed, but the item system,  
+The rank system will not change, but the item system,  
 some death and shot patterns and the skills of the player will be changed.  
 **This version will be a preview of the definitive version of Target Xplosion**  
 Moreover, it will be focused on the main menu, options, and the profile system.  
 This will be the most important part of the game.  
-It will also have new levels.
 
+  * Title screen
   * Menu (play, options)
   * Option (set joystick/keyboard command)
   * Improve the joystick integration
@@ -94,7 +93,7 @@ It will also have new levels.
   * Joystick integration (Work in progress)
   * Giga bullet and Tera bullet
   * Include other enemy types (add new pattern for each new enemy kind)
-  * Build various levels (21 levels) ; status : 1/21 level(s)
+  * Build various levels (21 levels) ; status : 2/21 level(s)
   * Create a title screen + the main menu (play, practice, credits)
   * Create a complete profile system (create, delete, update, read)
   * Modify the main menu (create a zelda-like menu) to integrate  
@@ -122,6 +121,5 @@ the number of total deaths)
   * Story mode
   * Scoring and survival mode
   * In solo mode, choose the device to play (keyboard or gamepad)
-  * Multiplayer mode (Version 1.1 or before)
 
 
