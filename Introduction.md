@@ -18,7 +18,9 @@ Each rank is like a difficulty level. 3 ranks are available :
  * C : the easiest rank
 
 According to your score in a level, you can start the next level with a higher or a lower rank, or even at the same rank.  
-A the first level, you do not have a rank. It will be defined in the second level.
+A the first level, you do not have a rank. It will be defined in the second level.  
+Enemies have more health points and a better resistance when the rank is higher. But the player his also more powerful.  
+The projectiles are more powerful for the player and enemies.
 
 You have different weapons you will use in this game (missiles, laser,...).  
 To get a weapon, you need to take some items that appears in the game.  
