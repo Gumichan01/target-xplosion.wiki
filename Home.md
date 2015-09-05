@@ -1,3 +1,3 @@
 Welcome to the target-xplosion wiki!  
 
-**First Demo available [here] (https://github.com/Gumichan01/target-xplosion/wiki/Introduction#download)**
+**[Demo of the game] (https://github.com/Gumichan01/target-xplosion/releases)**
