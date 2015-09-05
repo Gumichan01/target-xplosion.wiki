@@ -1,7 +1,5 @@
 # Target Xplosion #
 
-
-
 ## Summary ##
 
 
@@ -14,18 +12,17 @@
 ## Gameplay (Work in progress) ##
 
 The game consists of various levels. On each level you begin with a rank.  
-A rank is like a difficulty level. 3 ranks are available :
+Each rank is like a difficulty level. 3 ranks are available :
  * A : the hardest rank
  * B : the normal rank
  * C : the easiest rank
 
-According to your score in a level, you can start the next level  
-with a higher or a lower rank, or even at the same rank.
+According to your score in a level, you can start the next level with a higher or a lower rank, or even at the same rank.  
+A the first level, you do not have a rank. It will be defined in the second level.
 
-~~You have different weapons you will 
-use in this game (missiles, laser,...).~~ A new game system will be set soon...
-
-
+You have different weapons you will use in this game (missiles, laser,...).  
+To get a weapon, you need to take some items that appears in the game.  
+Each item gives you a specific bonus (heakth, shield, missiles ammo,...).  
 
 
 ## Technical features (Work in progress) ##
@@ -33,18 +30,18 @@ use in this game (missiles, laser,...).~~ A new game system will be set soon...
 The game will have these following features (non exhaustive) :
 
   * a scoring system
-  * a zelda-like profile system
+  * a profile system
   * an auto-saving system
-  * moding (sprite, sound, music)
+  * moding (sprite, music, [level configuration] (https://github.com/Gumichan01/tx-level-generator))
   * practice mode
-  * multiplayer mode (with joystick for the 2nd player)
+  * co-operation mode ?
   * etc.
 
 
 
 ## Languages and library ##
 
-The game is developed in C++, uses the SDL library thanks to [LunatiX Engine](https://code.google.com/p/lunatix-engine/) and the Lua scripts.
+The game was developed in C++, uses the SDL library thanks to [LunatiX Engine](https://github.com/gumichan01/lunatix-engine) and the Lua scripts.
 
 
 ## Download ##
