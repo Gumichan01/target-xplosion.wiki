@@ -24,7 +24,7 @@ The projectiles are more powerful for the player and enemies.
 
 You have different weapons you will use in this game (missiles, laser,...).  
 To get a weapon, you need to take some items that appears in the game.  
-Each item gives you a specific bonus (heakth, shield, missiles ammo,...).  
+Each item gives you a specific bonus (health, shield, missiles ammo,...).  
 
 
 ## Technical features (Work in progress) ##
