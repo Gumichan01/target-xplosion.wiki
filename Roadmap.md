@@ -66,9 +66,8 @@ a new level, and the rank system.
 
 
 ## Version 0.5 ##
-
-This version will be a sort of reboot.  
-Actually, the game system will be rebuilt.
+  
+The game system will undergo some updates.
 The rank system will not change, but the item system,  
 some death and shot patterns and the skills of the player will be changed.  
 **This version will be a preview of the definitive version of Target Xplosion**  
@@ -83,7 +82,7 @@ This will be the most important part of the game.
   * Auto-save system
   * More level of course (^_^)
   * Rebuild the item management
-  * Rebuild the game system from scratch
+  * Update and improve the game system
   * Animation of entities explosion (player, enemies,~~boss~~)
 
 
@@ -108,7 +107,7 @@ the number of total deaths)
 
 ## Important features ##
 
- * Rank system (difficulty)
+ * ~~Rank system (difficulty)~~
  * ~~Integrate different weapons~~
  * ~~Allow moding on the player assets and the level music~
  * Tutorial
