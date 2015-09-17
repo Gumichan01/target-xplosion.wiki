@@ -95,8 +95,7 @@ This will be the most important part of the game.
   * Build various levels (21 levels) ; status : 2/21 level(s)
   * Create a title screen + the main menu (play, practice, credits)
   * Create a complete profile system (create, delete, update, read)
-  * Modify the main menu (create a zelda-like menu) to integrate  
-the profil system
+  * Profile system integration
   * Build an auto-save system (save the player's features [max\_health,  
 attack, shield, critical rate, bombs], the next level id, and 
 the number of total deaths)
@@ -109,7 +108,8 @@ the number of total deaths)
 
  * ~~Rank system (difficulty)~~
  * ~~Integrate different weapons~~
- * ~~Allow moding on the player assets and the level music~
+ * ~~Allow moding on the player assets and the level music~~
+ * Bullet patterns (~~Shot on target~~,~~Circle Bullet~~,...)
  * Tutorial
  * New game+
 
