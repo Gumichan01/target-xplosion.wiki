@@ -13,9 +13,10 @@
 
 The game consists of various levels. On each level you begin with a rank.  
 Each rank is like a difficulty level. 3 ranks are available :
- * A : the hardest rank
- * B : the normal rank
- * C : the easiest rank
+
+  * A : the hardest rank
+  * B : the normal rank
+  * C : the easiest rank
 
 According to your score in a level, you can start the next level with a higher or a lower rank, or even at the same rank.  
 A the first level, you do not have a rank. It will be defined in the second level.  
