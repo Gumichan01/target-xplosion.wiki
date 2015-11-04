@@ -74,6 +74,12 @@ some death and shot patterns and the skills of the player will be changed.
 Moreover, it will be focused on the main menu, options, and the profile system.  
 This will be the most important part of the game.  
 
+### Source code ###
+
+  * Modern C++ code (C++ 11) 
+
+### Game ###
+
   * Title screen
   * Menu (play, options)
   * Option (set joystick/keyboard command)
