@@ -76,7 +76,7 @@ This will be the most important part of the game.
 
 ### Source code ###
 
-  * Modern C++ code (C++ 11) 
+  * Modern C++ code (C++ 11)  
 
 ### Game ###
 
@@ -97,6 +97,7 @@ This will be the most important part of the game.
 
   * Joystick integration (Work in progress)
   * Giga bullet and Tera bullet
+  * BulletML integration
   * Include other enemy types (add new pattern for each new enemy kind)
   * Build various levels (21 levels) ; status : 2/21 level(s)
   * Create a title screen + the main menu (play, practice, credits)
