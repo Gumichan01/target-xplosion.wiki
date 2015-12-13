@@ -76,7 +76,7 @@ This will be the most important part of the game.
 
 ### Source code ###
 
-  * Modern C++ code (C++ 11)  
+  * ~~Modern C++ code (C++ 11)~~
 
 ### Game ###
 
@@ -87,7 +87,9 @@ This will be the most important part of the game.
   * Profile system
   * Auto-save system
   * More level of course (^_^)
-  * Rebuild the item management
+  * Rebuild the resource management
+  * Set the balance of the two first levels
+  * Refactoring of some enemy patterns
   * Update and improve the game system
   * Animation of entities explosion (player, enemies,~~boss~~)
 
