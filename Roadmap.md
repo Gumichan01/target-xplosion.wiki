@@ -68,7 +68,7 @@ a new level, and the rank system.
 ## Version 0.5 ##
   
 The game system will undergo some updates.
-The rank system will not change, but the item system,  
+The rank system will not be changed, but the item system,  
 some death and shot patterns and the skills of the player will be changed.  
 **This version will be a preview of the definitive version of Target Xplosion**  
 Moreover, it will be focused on the main menu, options, and the profile system.  
@@ -85,7 +85,6 @@ This will be the most important part of the game.
   * Option (set joystick/keyboard command)
   * Improve the joystick integration
   * Profile system
-  * Auto-save system
   * More level of course (^_^)
   * Rebuild the resource management
   * Set the balance of the two first levels
@@ -99,16 +98,16 @@ This will be the most important part of the game.
 
   * Joystick integration (Work in progress)
   * Giga bullet and Tera bullet
-  * Include other enemy types (add new pattern for each new enemy kind)
-  * Build various levels (21 levels) ; status : 2/21 level(s)
+  * Include other enemy types (add new pattern for each new kind of enemy)
+  * Build various levels (6 levels) ; status : 1/6 level(s)
   * Create a title screen + the main menu (play, practice, credits)
   * Create a complete profile system (create, delete, update, read)
   * Profile system integration
-  * Build an auto-save system (save the player's features [max\_health,  
-attack, shield, critical rate, bombs], the next level id, and 
-the number of total deaths)
+  * Auto-save system (save the player's features (max\_health, attack, shield, 
+critical rate, bombs), the next level id, and the number of total deaths)
   * Credits
   * Localization
+  * Mac OS version
 
 
 
