@@ -70,24 +70,23 @@ a new level, and the rank system.
 The game system will undergo some updates.
 The rank system will not be changed, but the item system,  
 some death and shot patterns and the skills of the player will be changed.  
-**This version will be a preview of the definitive version of Target Xplosion**  
-Moreover, it will be focused on the main menu, options, and the profile system.  
-This will be the most important part of the game.  
+**This version will be a preview of the definitive version of Target Xplosion**.  
 
 ### Source code ###
 
   * ~~Modern C++ code (C++ 11)~~
+  * Modify the Game class. It is too big
+  * Rebuild the resource management
+  * Modify the XML file and the XML reader to integrate the support of basic sounds 
+  
 
 ### Game ###
 
   * Title screen
   * Menu (play, options)
   * Option (set joystick/keyboard command)
-  * Improve the joystick integration
-  * Profile system
-  * More level of course (^_^)
-  * Rebuild the resource management
-  * Set the balance of the two first levels
+  * 2 levels at least (^_^) (the first level was done)
+  * Set the balance of the levels
   * Refactoring of some enemy patterns
   * Update and improve the game system
   * Animation of entities explosion (player, enemies,~~boss~~)
@@ -96,7 +95,7 @@ This will be the most important part of the game.
 
 ## To version 1.0 ##
 
-  * Joystick integration (Work in progress)
+  * Complete gamepad integration
   * Giga bullet and Tera bullet
   * Include other enemy types (add new pattern for each new kind of enemy)
   * Build various levels (6 levels) ; status : 1/6 level(s)
