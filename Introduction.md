@@ -42,7 +42,7 @@ The game will have these following features (non exhaustive) :
 
 ## Languages and library ##
 
-The game was developed in C++, uses the SDL2 library thanks to [LunatiX Engine](https://github.com/gumichan01/lunatix-engine) and the Lua scripts.
+The game was developed in C++, uses the SDL2 library thanks to the [LunatiX Engine](https://github.com/gumichan01/lunatix-engine) and the Lua scripts.
 
 
 ## Licence ##
