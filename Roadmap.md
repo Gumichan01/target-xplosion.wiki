@@ -87,7 +87,7 @@ some death and shot patterns and the skills of the player will be changed.
   * Option (set joystick/keyboard command)
   * 2 levels at least (^_^) (the first level was done)
   * Set the balance of the levels
-  * Refactoring of some enemy patterns
+  * ~~Refactoring of some enemy patterns~~
   * Update and improve the game system
   * Animation of entities explosion (player, enemies,~~boss~~)
 
