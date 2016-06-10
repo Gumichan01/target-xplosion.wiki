@@ -1,7 +1,5 @@
 # Roadmap #
 
-  * Let's go (^_^)
-
 ## ~~Version 0.1~~ ##
 
   * ~~Physic engine~~
@@ -16,8 +14,6 @@
   * ~~Display all sprites~~
   * ~~Create a configuration file (width, height, fullscreen choice, ...)~~
 
-
-
 ## ~~Version 0.2~~ ##
 
   * ~~Integrate other missiles types (classic shoot, rocket, laser, bomb)~~
@@ -30,8 +26,6 @@
   * ~~Create a Linux version of the game~~
   * ~~Integrate new items and their effects (Health, Shield, Rocket bonus, Bomb bonus, Laser bonus)~~
 
-
-  
 ## ~~Version 0.3~~ ##
 
   * ~~Rebuild the game engine using LunatiX Engine 0.5~~
@@ -45,11 +39,9 @@
   * ~~Create the first boss~~
   * ~~Improve the gameplay of the keyboard~~
 
-
-  
 ## Version 0.4 ##
 
-This version will have an XML configuration,  
+This version will have an XML configuration,
 a new level, and the rank system.
 
   * ~~Integrate new modifications from LunatiX Engine 0.6~~
@@ -63,22 +55,20 @@ a new level, and the rank system.
   * ~~Integrate the rank system~~
   * ~~Refactored the source code. This is nasty!~~
 
-
-
 ## Version 0.5 ##
-  
+
 The game system will undergo some updates.
-The rank system will not be changed, but the item system,  
-some death and shot patterns and the skills of the player will be changed.  
-**This version will be a preview of the definitive version of Target Xplosion**.  
+The rank system will not be changed, but the item system,
+some death and shot patterns and the skills of the player will be changed.
+**This version will be a preview of the definitive version of Target Xplosion**.
 
 ### Source code ###
 
   * ~~Modern C++ code (C++ 11)~~
+  * ***Clean the source code***
   * Modify the Game class. It is too big
   * Rebuild the resource management
-  * Modify the XML file and the XML reader to integrate the support of basic sounds 
-  
+  * Modify the XML file and the XML reader to integrate the support of basic sounds
 
 ### Game ###
 
@@ -91,9 +81,7 @@ some death and shot patterns and the skills of the player will be changed.
   * Update and improve the game system
   * Animation of entities explosion (player, enemies,~~boss~~)
 
-
-
-## To version 1.0 ##
+## Final goal : version 1.0 ##
 
   * Complete gamepad integration
   * Giga bullet and Tera bullet
@@ -102,13 +90,11 @@ some death and shot patterns and the skills of the player will be changed.
   * Create a title screen + the main menu (play, practice, credits)
   * Create a complete profile system (create, delete, update, read)
   * Profile system integration
-  * Auto-save system (save the player's features (max\_health, attack, shield, 
+  * Auto-save system (save the player's features (max\_health, attack, shield,
 critical rate, bombs), the next level id, and the number of total deaths)
   * Credits
   * Localization
   * Mac OS version
-
-
 
 ## Important features ##
 
@@ -119,12 +105,8 @@ critical rate, bombs), the next level id, and the number of total deaths)
  * Tutorial
  * New game+
 
-
-
 ## Other possibles features ##
 
   * Story mode
   * Scoring and survival mode
   * In solo mode, choose the device to play (keyboard or gamepad)
-
-
