@@ -65,31 +65,29 @@ some death and shot patterns and the skills of the player will be changed.
 ### Source code ###
 
   * ~~Modern C++ code (C++ 11)~~
-  * ***Clean the source code***
-  * Modify the Game class. It is too big
-  * Rebuild the resource management
-  * Modify the XML file and the XML reader to integrate the support of basic sounds
+  * ~~Clean the source code~~
+  * ~~Modify the Game class. It is too big~~
+  * ~~Rebuild the resource management~~
+  * ~~Modify the XML file and the XML reader to integrate the support of basic sounds~~
 
 ### Game ###
 
   * Title screen
-  * Menu (play, options)
-  * Option (set joystick/keyboard command)
+  * Menu (Arcade, Survival, Option)
+  * Option (set joystick/keyboard command, Sound)
   * 2 levels at least (^_^) (the first level was done)
   * Set the balance of the levels
   * ~~Refactoring of some enemy patterns~~
   * Update and improve the game system
-  * Animation of entities explosion (player, enemies,~~boss~~)
+  * Animation of entities explosion (player, enemies, ~~boss~~)
 
 ## Final goal : version 1.0 ##
 
   * Complete gamepad integration
   * Giga bullet and Tera bullet
   * Include other enemy types (add new pattern for each new kind of enemy)
-  * Build various levels (6 levels) ; status : 1/6 level(s)
-  * Create a title screen + the main menu (play, practice, credits)
-  * Create a complete profile system (create, delete, update, read)
-  * Profile system integration
+  * Build various levels (6 levels); status: 1/6 level(s)
+  * Create a title screen + the main menu (Arcade, Survival, Option)
   * Auto-save system (save the player's features (max\_health, attack, shield,
 critical rate, bombs), the next level id, and the number of total deaths)
   * Credits
@@ -101,8 +99,8 @@ critical rate, bombs), the next level id, and the number of total deaths)
  * ~~Rank system (difficulty)~~
  * ~~Integrate different weapons~~
  * ~~Allow moding on the player assets and the level music~~
- * Bullet patterns (~~Shot on target~~,~~Circle Bullet~~,...)
- * Tutorial
+ * Bullet patterns (~~Shot on target~~, ~~Circle Bullet~~,...)
+ * Tutorial?
  * New game+
 
 ## Other possibles features ##
