@@ -73,8 +73,8 @@ some death and shot patterns and the skills of the player will be changed.
 ### Game ###
 
   * Title screen
-  * Menu (Arcade, Survival, Option)
-  * Option (set joystick/keyboard command, Sound)
+  * Menu (Play, Option, Quit)
+  * Option (set gamepad command, Sound volume, fullscreen mode)
   * 2 levels at least (^_^) (the first level was done)
   * Set the balance of the levels
   * ~~Refactoring of some enemy patterns~~
