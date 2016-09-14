@@ -72,14 +72,13 @@ some death and shot patterns and the skills of the player will be changed.
 
 ### Game ###
 
-  * Title screen
-  * Menu (Play, Option, Quit)
-  * Option (set gamepad command, Sound volume, fullscreen mode)
+  * ~~Title screen~~
+  * ~~Menu (Play, Option, Quit)~~
+  * Option (set gamepad command, ~~Sound volume~~, fullscreen mode)
   * 2 levels at least (^_^) (the first level was done)
-  * Set the balance of the levels
   * ~~Refactoring of some enemy patterns~~
-  * Update and improve the game system
-  * Animation of entities explosion (player, enemies, ~~boss~~)
+  * ~~Update and improve the game system~~
+  * Animation of entities explosion (player?, enemies, ~~boss~~)
 
 ## Final goal : version 1.0 ##
 
