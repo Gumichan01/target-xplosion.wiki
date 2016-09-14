@@ -39,7 +39,7 @@
   * ~~Create the first boss~~
   * ~~Improve the gameplay of the keyboard~~
 
-## Version 0.4 ##
+## ~~Version 0.4~~ ##
 
 This version will have an XML configuration,
 a new level, and the rank system.
@@ -74,7 +74,7 @@ some death and shot patterns and the skills of the player will be changed.
 
   * ~~Title screen~~
   * ~~Menu (Play, Option, Quit)~~
-  * Option (set gamepad command, ~~Sound volume~~, fullscreen mode)
+  * Option (set gamepad command, ~~Sound volume~~, ~~fullscreen mode~~)
   * 2 levels at least (^_^) (the first level was done)
   * ~~Refactoring of some enemy patterns~~
   * ~~Update and improve the game system~~
