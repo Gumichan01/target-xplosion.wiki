@@ -86,7 +86,7 @@ some death and shot patterns and the skills of the player will be changed.
   * Giga bullet and Tera bullet
   * Include other enemy types (add new pattern for each new kind of enemy)
   * Build various levels (6 levels); status: 1/6 level(s)
-  * Create a title screen + the main menu (Arcade, Survival, Option)
+  * Create a main menu (Arcade, Survival, ~~Option~~)
   * Auto-save system (save the player's features (max\_health, attack, shield,
 critical rate, bombs), the next level id, and the number of total deaths)
   * Credits
