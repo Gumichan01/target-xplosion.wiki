@@ -70,12 +70,17 @@ some death and shot patterns and the skills of the player will be changed.
   * ~~Rebuild the resource management~~
   * ~~Modify the XML file and the XML reader to integrate the support of basic sounds~~
 
+
+### Engine ###
+
+  * Update the library (LunatiX) → v0.9.0
+
 ### Game ###
 
   * ~~Title screen~~
   * ~~Menu (Play, Option, Quit)~~
   * Option (set gamepad command, ~~Sound volume~~, ~~fullscreen mode~~)
-  * 2 levels at least (^_^) (the first level was done)
+  * 3 levels (^\_^)
   * ~~Refactoring of some enemy patterns~~
   * ~~Update and improve the game system~~
   * Animation of entities explosion (player?, enemies, ~~boss~~)
