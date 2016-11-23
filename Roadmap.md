@@ -73,7 +73,7 @@ some death and shot patterns and the skills of the player will be changed.
 
 ### Engine ###
 
-  * Update the library (LunatiX) → v0.9.0
+  * Update the library (LunatiX) → v0.10.0
 
 ### Game ###
 
@@ -88,19 +88,19 @@ some death and shot patterns and the skills of the player will be changed.
 ## Final goal : version 1.0 ##
 
   * Complete gamepad integration
-  * Giga bullet and Tera bullet
+  * ~~Giga bullet~~ and Tera bullet
   * Include other enemy types (add new pattern for each new kind of enemy)
   * Build various levels (6 levels); status: 1/6 level(s)
   * Create a main menu (Arcade, Survival, ~~Option~~)
-  * Auto-save system (save the player's features (max\_health, attack, shield,
-critical rate, bombs), the next level id, and the number of total deaths)
+  * ~~Auto-save system (save the player's features (max\_health, attack, shield,
+critical rate, bombs), the next level id, and the number of total deaths)~~ NO NEED
   * Credits
   * Localization
   * Mac OS version
 
 ## Important features ##
 
- * ~~Rank system (difficulty)~~
+ * ~~Rank system (difficulty)~~ REMOVED
  * ~~Integrate different weapons~~
  * ~~Allow moding on the player assets and the level music~~
  * Bullet patterns (~~Shot on target~~, ~~Circle Bullet~~,...)
@@ -109,6 +109,6 @@ critical rate, bombs), the next level id, and the number of total deaths)
 
 ## Other possibles features ##
 
-  * Story mode
-  * Scoring and survival mode
+  * Story mode?
+  * ~~Scoring~~ and survival mode
   * In solo mode, choose the device to play (keyboard or gamepad)
