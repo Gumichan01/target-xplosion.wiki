@@ -57,11 +57,6 @@ a new level, and the rank system.
 
 ## Version 0.5 ##
 
-The game system will undergo some updates.
-The rank system will not be changed, but the item system,
-some death and shot patterns and the skills of the player will be changed.
-**This version will be a preview of the definitive version of Target Xplosion**.
-
 ### Source code ###
 
   * ~~Modern C++ code (C++ 11)~~
@@ -73,17 +68,28 @@ some death and shot patterns and the skills of the player will be changed.
 
 ### Engine ###
 
-  * Update the library (LunatiX) → v0.10.0
+  * Update the library (LunatiX) to v0.10.0
 
 ### Game ###
 
   * ~~Title screen~~
   * ~~Menu (Play, Option, Quit)~~
-  * Option (set gamepad command, ~~Sound volume~~, ~~fullscreen mode~~)
-  * 3 levels (^\_^)
+  * Option menu:
+    * Gamepad command
+    * ~~Sound volume~~
+    * ~~fullscreen mode~~
+  * 3 levels (level 2 in v0.4.6)
   * ~~Refactoring of some enemy patterns~~
   * ~~Update and improve the game system~~
-  * Animation of entities explosion (player?, enemies, ~~boss~~)
+  * More animation of entities explosion (player?, enemies, ~~boss~~) → v0.4.7
+  * More sound () → v0.4.8
+
+
+## Version 0.6 (DRAFT) ##
+
+### Game ###
+
+  * 4 levels
 
 ## Final goal : version 1.0 ##
 
@@ -100,7 +106,6 @@ critical rate, bombs), the next level id, and the number of total deaths)~~ NO N
 
 ## Important features ##
 
- * ~~Rank system (difficulty)~~ REMOVED
  * ~~Integrate different weapons~~
  * ~~Allow moding on the player assets and the level music~~
  * Bullet patterns (~~Shot on target~~, ~~Circle Bullet~~,...)
