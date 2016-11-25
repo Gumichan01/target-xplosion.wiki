@@ -81,6 +81,7 @@ a new level, and the rank system.
   * 3 levels (level 2 in v0.4.6)
   * ~~Refactoring of some enemy patterns~~
   * ~~Update and improve the game system~~
+  * * HUD update (information about the boss) → v0.4.7
   * More animation of entities explosion (player?, enemies, ~~boss~~) → v0.4.7
   * More sound () → v0.4.8
 
@@ -90,6 +91,7 @@ a new level, and the rank system.
 ### Game ###
 
   * 4 levels
+  * _Experimental_: combo system (scoring)
 
 ## Final goal : version 1.0 ##
 
@@ -97,9 +99,6 @@ a new level, and the rank system.
   * ~~Giga bullet~~ and Tera bullet
   * Include other enemy types (add new pattern for each new kind of enemy)
   * Build various levels (6 levels); status: 1/6 level(s)
-  * Create a main menu (Arcade, Survival, ~~Option~~)
-  * ~~Auto-save system (save the player's features (max\_health, attack, shield,
-critical rate, bombs), the next level id, and the number of total deaths)~~ NO NEED
   * Credits
   * Localization
   * Mac OS version
