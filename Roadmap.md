@@ -81,7 +81,7 @@ a new level, and the rank system.
   * 3 levels (level 2 in v0.4.6)
   * ~~Refactoring of some enemy patterns~~
   * ~~Update and improve the game system~~
-  * * HUD update (information about the boss) → v0.4.7
+  * HUD update (information about the boss) → v0.4.7
   * More animation of entities explosion (player?, enemies, ~~boss~~) → v0.4.7
   * More sound () → v0.4.8
 
