@@ -69,6 +69,7 @@ a new level, and the rank system.
 ### Engine ###
 
   * Update the library (LunatiX) to v0.10.0
+      - Create a class that stores the id of the window 
 
 ### Game ###
 
