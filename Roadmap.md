@@ -1,4 +1,4 @@
-# Roadmap #
+﻿# Roadmap #
 
 ## ~~Version 0.1~~ ##
 
@@ -68,38 +68,41 @@ a new level, and the rank system.
 
 ### Engine ###
 
-* Update the library (LunatiX) to v0.10.0
-      - Create a class that stores the id of the window
+* Update the library (LunatiX) to v0.10.0 → tx—v0.4.5
+* ~~Create a class that stores the id of the window~~
 
 ### Game ###
 
 * ~~Title screen~~
 * ~~Menu (Play, Option, Quit)~~
 * Option menu:
-  * Gamepad command
-  * ~~Sound volume~~
-  * ~~fullscreen mode~~
-* 3 levels (level 2 in v0.4.6)
+ * Gamepad command
+ * ~~Sound volume~~
+ * ~~fullscreen mode~~
+* 3 levels — level 2 done
 * ~~Refactoring of some enemy patterns~~
 * ~~Update and improve the game system~~
-* HUD update (information about the boss) → v0.4.7
-* More animation of entities explosion (player?, enemies, ~~boss~~) → v0.4.7
-* More sound () → v0.4.8
+* ~~HUD update (information about the boss)~~
+* More animation of entities explosion (player?, enemies, ~~boss~~)
+* More sound
 
 
 ## Version 0.6 (DRAFT) ##
+
+* 4 levels
 
 ### Game ###
 
 * 4 levels
 * _Experimental_: combo system (scoring)
 
+
 ## Final goal : version 1.0 ##
 
 * Complete gamepad integration
-* ~~Giga bullet~~ and Tera bullet
+* ~~Giga bullet~~(OK, but is that useful?) and Tera bullet
 * Include other enemy types (add new pattern for each new kind of enemy)
-* Build various levels (6 levels); status: 1/6 level(s)
+* Build various levels (6 levels); status: 2/6 level(s)
 * Credits
 * Localization
 * Mac OS version
@@ -107,13 +110,12 @@ a new level, and the rank system.
 ## Important features ##
 
  * ~~Integrate different weapons~~
- * ~~Allow moding on the player assets and the level music~~
+ * ~~Allow moding on the player assets and the level music~~ (It cannot be possible, but )
  * Bullet patterns (~~Shot on target~~, ~~Circle Bullet~~,...)
  * Tutorial?
  * New game+
 
 ## Other possibles features ##
 
-* Story mode?
-* ~~Scoring~~ and survival mode
+* ~~Scoring~~ (OK) and survival mode
 * In solo mode, choose the device to play (keyboard or gamepad)
