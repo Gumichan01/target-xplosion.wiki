@@ -1,4 +1,5 @@
-﻿# Roadmap #
+﻿
+# Roadmap #
 
 ## ~~Version 0.1~~ ##
 
@@ -55,6 +56,7 @@ a new level, and the rank system.
 * ~~Integrate the rank system~~
 * ~~Refactored the source code. This is nasty!~~
 
+
 ## Version 0.5 ##
 
 ### Source code ###
@@ -83,8 +85,26 @@ a new level, and the rank system.
 * ~~Refactoring of some enemy patterns~~
 * ~~Update and improve the game system~~
 * ~~HUD update (information about the boss)~~
-* More animation of entities explosion (player?, enemies, ~~boss~~)
-* More sound
+* More animation of entities explosion (player, enemies, ~~boss~~)
+* More sound (~~voices~~, explosion, shots)
+
+
+> v0.4.7
+
+
+* Menu update
+   * Write the volume directly in the text area.
+   * Gamepad integration.
+
+- Game
+   * ~~New HUD~~
+   * ~~Combo system~~
+   * ~~Score system update~~
+   * ~~Fire power system update~~
+   * Background music information
+   * ~~The hit box of the player is smaller~~
+   * Sound: added voices
+
 
 
 ## Version 0.6 (DRAFT) ##
@@ -102,20 +122,23 @@ a new level, and the rank system.
 * Complete gamepad integration
 * ~~Giga bullet~~(OK, but is that useful?) and Tera bullet
 * Include other enemy types (add new pattern for each new kind of enemy)
-* Build various levels (6 levels); status: 2/6 level(s)
+* Build levels (6 levels); status: 2/6 level(s)
 * Credits
 * Localization
 * Mac OS version
 
 ## Important features ##
 
- * ~~Integrate different weapons~~
- * ~~Allow moding on the player assets and the level music~~ (It cannot be possible, but )
- * Bullet patterns (~~Shot on target~~, ~~Circle Bullet~~,...)
- * Tutorial?
- * New game+
+* Tutorial?
+* New game+ (2nd loop) with these criteria:
+   * A rank at each level
+   * No death
+   * Max combo >= 2048
 
 ## Other possibles features ##
 
-* ~~Scoring~~ (OK) and survival mode
+* ~~Scoring~~ (done)
+* No item mode: play the game without items
+* No life mode: no health point → one hit = one death
+* No Continue: one hit = game over
 * In solo mode, choose the device to play (keyboard or gamepad)
