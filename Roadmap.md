@@ -78,7 +78,7 @@ a new level, and the rank system.
 * ~~Title screen~~
 * ~~Menu (Play, Option, Quit)~~
 * Option menu:
- * Gamepad (Xbox360 controller)
+ * ~~Gamepad (Xbox360 controller)~~
  * ~~Sound volume~~
  * ~~fullscreen mode~~
 * 3 levels — level 2 done
@@ -94,14 +94,14 @@ a new level, and the rank system.
 
 * Menu update
    * ~~Write the volume directly in the text area~~
-   * Xbox 360 controller integration
+   * ~~Xbox 360 controller integration~~
 
 - Game
    * ~~New HUD~~
    * ~~Combo system~~
    * ~~Score system update~~
    * ~~Fire power system update~~
-   * Background music information
+   * ~~Background music information~~
    * ~~The hit box of the player is smaller~~
    * Sound: added voices
 
