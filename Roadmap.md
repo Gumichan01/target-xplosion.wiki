@@ -96,15 +96,21 @@ a new level, and the rank system.
    * ~~Write the volume directly in the text area~~
    * ~~Xbox 360 controller integration~~
 
-- Game
+* Game
    * ~~New HUD~~
    * ~~Combo system~~
    * ~~Score system update~~
    * ~~Fire power system update~~
    * ~~Background music information~~
    * ~~The hit box of the player is smaller~~
-   * Sound: added voices
+   * ~~Sound: added voices~~
 
+
+> v0.4.8
+
+* Game
+   * New enemies (level #3)
+   * Death animation (player, enemy)
 
 
 ## Version 0.6 (DRAFT) ##
@@ -114,12 +120,12 @@ a new level, and the rank system.
 ### Game ###
 
 * 4 levels
-* _Experimental_: combo system (scoring)
+* ~~_Experimental_: combo system (scoring)~~
 
 
 ## Final goal : version 1.0 ##
 
-* Complete gamepad integration
+* ~~Complete gamepad integration~~
 * ~~Giga bullet~~(OK, but is that useful?) and Tera bullet
 * Include other enemy types (add new pattern for each new kind of enemy)
 * Build levels (6 levels); status: 2/6 level(s)
