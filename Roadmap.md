@@ -110,7 +110,8 @@ a new level, and the rank system.
 
 * Game
    * New enemies (level #3)
-   * Death animation (player, enemy)
+   * Death animation (~~player~~, enemy)
+   * When the enemy appears, it can be destroyed (~250-500ms)
 
 
 ## Version 0.6 (DRAFT) ##
