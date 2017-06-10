@@ -85,8 +85,8 @@ a new level, and the rank system.
 * ~~Refactoring of some enemy patterns~~
 * ~~Update and improve the game system~~
 * ~~HUD update (information about the boss)~~
-* More animation of entities explosion (player, enemies, ~~boss~~)
-* More sound (~~voices~~, explosion, shots)
+* ~~More animation of entities explosion (player, enemies, boss)~~
+* More sound (~~voices~~, ~~explosion~~, shots)
 
 
 > v0.4.7
@@ -110,8 +110,8 @@ a new level, and the rank system.
 
 * Game
    * New enemies (level #3)
-   * Death animation (~~player~~, enemy)
-   * When the enemy appears, it can be destroyed (~250-500ms)
+   * Death animation (~~player~~, ~~enemy~~)
+   * ~~When the enemy appears, it can be destroyed immediately (~250-500ms)~~
 
 
 ## Version 0.6 (DRAFT) ##
@@ -138,9 +138,9 @@ a new level, and the rank system.
 
 * Tutorial?
 * New game+ (2nd loop) with these criteria:
-   * A rank at each level
+   * 'A' rank at each level
    * No death
-   * Max combo >= 2048
+   * Max combo >= 500
 
 ## Other possibles features ##
 
