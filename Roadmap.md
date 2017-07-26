@@ -42,8 +42,8 @@
 
 ## ~~Version 0.4~~ ##
 
-This version will have an XML configuration,
-a new level, and the rank system.
+~~This version will have an XML configuration,
+a new level, and the rank system.~~
 
 * ~~Integrate new modifications from LunatiX Engine 0.6~~
 * ~~Store the path to the main assets in a XML file~~
@@ -57,9 +57,9 @@ a new level, and the rank system.
 * ~~Refactored the source code. This is nasty!~~
 
 
-## Version 0.5 ##
+## ~~Version 0.5~~ ##
 
-### Source code ###
+### ~~Source code~~ ###
 
 * ~~Modern C++ code (C++ 11)~~
 * ~~Clean the source code~~
@@ -68,20 +68,20 @@ a new level, and the rank system.
 * ~~Modify the XML file and the XML reader to integrate the support of basic sounds~~
 
 
-### Engine ###
+### ~~Engine~~ ###
 
-* Update the library (LunatiX) to v0.11.0
+* ~~Update the library (LunatiX) to v0.11.0~~
 * ~~Create a class that stores the id of the window~~
 
-### Game ###
+### ~~Game~~ ###
 
 * ~~Title screen~~
 * ~~Menu (Play, Option, Quit)~~
-* Option menu:
+* ~~Option menu:~~
  * ~~Gamepad (Xbox360 controller)~~
  * ~~Sound volume~~
  * ~~fullscreen mode~~
-* 3 levels — level 2 done
+* ~~3 levels — level 2 done~~
 * ~~Refactoring of some enemy patterns~~
 * ~~Update and improve the game system~~
 * ~~HUD update (information about the boss)~~
@@ -89,14 +89,14 @@ a new level, and the rank system.
 * More sound (~~voices~~, ~~explosion~~, shots)
 
 
-> v0.4.7
+> ~~v0.4.7~~
 
 
-* Menu update
+* ~~Menu update~~
    * ~~Write the volume directly in the text area~~
    * ~~Xbox 360 controller integration~~
 
-* Game
+* ~~Game~~
    * ~~New HUD~~
    * ~~Combo system~~
    * ~~Score system update~~
@@ -106,11 +106,11 @@ a new level, and the rank system.
    * ~~Sound: added voices~~
 
 
-> v0.4.8
+> ~~v0.4.8~~
 
-* Game
-   * New enemies (level #3)
-   * Death animation (~~player~~, ~~enemy~~)
+* ~~Game~~
+   * ~~New enemies (level 3)~~
+   * ~~Death animation (play, enemy)~~
    * ~~When the enemy appears, it can be destroyed immediately (~250-500ms)~~
 
 
@@ -144,7 +144,7 @@ a new level, and the rank system.
 
 ## Other possibles features ##
 
-* ~~Scoring~~ (done)
+* ~~Scoring~~
 * No item mode: play the game without items
 * No life mode: no health point → one hit = one death
 * No Continue: one hit = game over
