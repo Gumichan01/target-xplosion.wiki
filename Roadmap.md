@@ -86,7 +86,6 @@ a new level, and the rank system.~~
 * ~~Update and improve the game system~~
 * ~~HUD update (information about the boss)~~
 * ~~More animation of entities explosion (player, enemies, boss)~~
-* More sound (~~voices~~, ~~explosion~~, shots)
 
 
 > ~~v0.4.7~~
@@ -114,14 +113,20 @@ a new level, and the rank system.~~
    * ~~When the enemy appears, it can be destroyed immediately (~250-500ms)~~
 
 
-## Version 0.6 (DRAFT) ##
+## Version 0.6 ##
 
-* 4 levels
+### Source code ###
+
+ * Clean nasty code
+ * Refactorize pattern in a dedicated function
 
 ### Game ###
 
 * 4 levels
-* ~~_Experimental_: combo system (scoring)~~
+* More sound (shots)
+* Panoramic sound
+* Dynamic game balance
+* Game control with any gamepad
 
 
 ## Final goal : version 1.0 ##
@@ -129,7 +134,7 @@ a new level, and the rank system.~~
 * ~~Complete gamepad integration~~
 * ~~Giga bullet~~(OK, but is that useful?) and Tera bullet
 * Include other enemy types (add new pattern for each new kind of enemy)
-* Build levels (6 levels); status: 2/6 level(s)
+* Build levels (6 levels); status: 3/6 level(s)
 * Credits
 * Localization
 * Mac OS version
@@ -139,13 +144,10 @@ a new level, and the rank system.~~
 * Tutorial?
 * New game+ (2nd loop) with these criteria:
    * 'A' rank at each level
-   * No death
-   * Max combo >= 500
+   * 2 deaths, no more
+   * Total Max combo >= 24000
 
 ## Other possibles features ##
 
 * ~~Scoring~~
-* No item mode: play the game without items
-* No life mode: no health point → one hit = one death
-* No Continue: one hit = game over
 * In solo mode, choose the device to play (keyboard or gamepad)
