@@ -117,37 +117,36 @@ a new level, and the rank system.~~
 
 ### Source code ###
 
- * Clean nasty code
- * Refactorize pattern in a dedicated function
+* Clean nasty code
+* Refactorize pattern in a dedicated function
 
 ### Game ###
 
 * 4 levels
 * More sound (shots)
-* Panoramic sound
-* Dynamic game balance
+* Dynamic game balance (WIP)
 * Game control with any gamepad
+* Score system
+
+
+## Version 0.7 (beta) ##
+
+* 5 levels
+* i18n
+* Dynamic game balance
+
 
 
 ## Final goal : version 1.0 ##
 
 * ~~Complete gamepad integration~~
-* ~~Giga bullet~~(OK, but is that useful?) and Tera bullet
-* Include other enemy types (add new pattern for each new kind of enemy)
 * Build levels (6 levels); status: 3/6 level(s)
 * Credits
+* 2nd loop
 * Localization
 * Mac OS version
 
-## Important features ##
+## Possible feature ##
 
-* Tutorial?
-* New game+ (2nd loop) with these criteria:
-   * 'A' rank at each level
-   * 2 deaths, no more
-   * Total Max combo >= 24000
+* Tutorial
 
-## Other possibles features ##
-
-* ~~Scoring~~
-* In solo mode, choose the device to play (keyboard or gamepad)
