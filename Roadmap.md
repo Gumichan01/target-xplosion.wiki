@@ -10,14 +10,13 @@
 
 ### Engine ###
 
-* LunatiX 0.13.0
+* ~~LunatiX 0.13.0~~
 
 ### Game ###
 
 * 4 levels
 * More sound (shots)
-* Dynamic game balance (WIP)
-* Game control with any gamepad
+* ~~Game control with any gamepad~~
 * Score system
 
 
@@ -33,7 +32,7 @@
 * ~~Complete gamepad integration~~
 * Build levels (5 levels); status: 3/5 level(s)
 * Credits
-* 2nd loop
+* 2nd loop?
 * Localization
 * Mac OS version
 
