@@ -10,7 +10,7 @@
 
 ### Engine ###
 
-* ~~LunatiX 0.13.0~~
+* LunatiX 0.14
 
 ### Game ###
 
@@ -20,7 +20,7 @@
 * Score system
 
 
-## Version 0.7 (beta) ##
+## Version 0.7 ##
 
 * 5 levels
 * i18n
